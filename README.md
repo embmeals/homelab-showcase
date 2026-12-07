@@ -178,7 +178,7 @@ Crons in `JobSchedules` are read in the Mac's local time zone, so `0 3 * * *` me
 ├─────────────────────────────────────────────────────┤
 │  Synology DS918+ NAS — Media Library                │
 │                                                     │
-│  Movies + TV on SHR (RAID 5), Btrfs, ~2.7TB         │
+│  Movies + TV on SHR (RAID 5), Btrfs, ~17TB          │
 │  Container Manager: Bazarr                          │
 │  NFS export to the Mac only                         │
 ├─────────────────────────────────────────────────────┤
